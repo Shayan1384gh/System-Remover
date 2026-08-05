@@ -28,8 +28,6 @@ Learning Objectives:
 - 🧠 How viruses destroy operating systems
 
 
-# 🛡️ Safety Instructions
-
 ## ⚠️ RULES FOR SAFE TESTING
 
 | Rule | Description |
