@@ -15,36 +15,13 @@
 
 </div>
 
----
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                  💀 SYSTEM DESTROYER                         ┃
-┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
-
- ⚠️ DESTRUCTION MODULES
-
-  1 ▸ Delete System Files
-  2 ▸ Remove Registry Keys (Windows)
-  3 ▸ Destroy Kernel (Linux/macOS)
-  4 ▸ Kill Critical Processes
-  5 ▸ Destroy Network Connectivity
-  6 ▸ Corrupt Filesystem (MBR/GPT)
-  7 ▸ Wipe User Data
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-  0 ▸ EXIT (System Destroyed)
-
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
----
-
 # ⚠️ WARNING
 
 ╔═══════════════════════════════════════════════════════════════╗
 ║                                                               ║
-║   🚨 THIS CODE WILL DESTROY YOUR OPERATING SYSTEM! 🚨       ║
+║   🚨 THIS CODE WILL DESTROY YOUR OPERATING SYSTEM! 🚨        ║
 ║                                                               ║
-║   ❌ Delete ALL system files                                  ║
+║   ❌ Delete ALL system files                                 ║
 ║   ❌ Make your OS UNBOOTABLE                                 ║
 ║   ❌ Destroy MBR/GPT partition table                         ║
 ║   ❌ Corrupt the entire filesystem                           ║
@@ -52,7 +29,7 @@
 ║   ❌ Break network connectivity                              ║
 ║   ❌ Kill critical system processes                          ║
 ║                                                               ║
-║   ⚠️  THERE IS NO WAY TO RECOVER! ⚠️                        ║
+║   ⚠️  THERE IS NO WAY TO RECOVER! ⚠️                         ║
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 ---
@@ -68,7 +45,6 @@ Learning Objectives:
 - 📁 File system operations
 - 🧠 How viruses destroy operating systems
 
----
 
 # 🛡️ Safety Instructions
 
@@ -82,7 +58,6 @@ Learning Objectives:
 | 💾 No Important Data | Don't keep important files in VM |
 | 📚 Educational Use | Only for learning purposes |
 
----
 
 # 📦 Requirements
 
@@ -94,132 +69,32 @@ Download and install Python:
 
 Verify installation:
 
-python --version
-or
-
 ```bash
-python3 --version
-
----
+python --version
+```
 
 ## 2️⃣ Clone Project
 
-bash
-git clone https://github.com/yourusername/system-destroyer.git
-cd system-destroyer
+```bash
+https://github.com/Shayan1384gh/System-Destroyer.git
+```
 
----
+## 3️⃣ Run Application
 
-## 3️⃣ Setup Virtual Machine
-
-**Using VirtualBox (Free):**
-bash
-# Download: https://www.virtualbox.org/
-# Create VM with 2GB RAM, 20GB storage
-# Install OS and take snapshot
-
-**Using VMware (Free):**
-bash
-# Download: https://www.vmware.com/products/workstation-player.html
-# Create VM with 2GB RAM, 20GB storage
-# Install OS and take snapshot
-
----
-
-## 4️⃣ Run Application
-
-bash
 # Windows (Run as Administrator)
+```bash
 python virus.py
+```
 
 # Linux/macOS (Run as Root)
+```bash
 sudo python3 virus.py
-
-# Make executable (Linux/macOS)
-chmod +x virus.py
-./virus.py
-`
+```
 
 ---
-
-- Python 3.8+
-- os (built-in)
-- platform (built-in)
-- shutil (built-in)
-- subprocess (built-in)
-- sys (built-in)
-- ctypes (built-in)
-- time (built-in)
-- random (built-in)
 
 No external libraries needed! All are Python built-ins.
 
----
-
-# 🎨 Preview
-
-==================================================
-    ██████╗ ███████╗███████╗████████╗██████╗
-    ██╔══██╗██╔════╝██╔════╝╚══██╔══╝██╔══██╗
-    ██║  ██║█████╗  ███████╗   ██║   ██████╔╝
-    ██║  ██║██╔══╝  ╚════██║   ██║   ██╔══██╗
-    ██████╔╝███████╗███████║   ██║   ██║  ██║
-    ╚═════╝ ╚══════╝╚══════╝   ╚═╝   ╚═╝  ╚═╝
-        🔥 SYSTEM DESTROYER v3.0 🔥
-==================================================
-
-⚠️ SYSTEM DESTROYER ACTIVATED ⚠️
-Press Ctrl+C to cancel (5 seconds)...
-
-[+] OS Detected: Linux
-[*] Destroying Linux...
-██████████████████████████████████████████████ 100%
-
-============================================================
-✅ Destroyed 156 files/folders
-❌ 3 errors occurred
-
---- Sample of destroyed items ---
-  • File: /boot/vmlinuz
-  • File: /etc/passwd
-  • Directory: /home/user
-  • File: /bin/bash
-============================================================
-
-[+] System destruction complete! GOODBYE! 👋
----
-
-# 🔄 Recovery Guide
-
-## Windows Recovery
-
-# Boot from Windows Installation USB
-# Select "Repair your computer"
-# Open Command Prompt
-
-bootrec /fixmbr
-bootrec /fixboot
-bootrec /scanos
-bootrec /rebuildbcd
-
-# If files are deleted, reinstall Windows
-## Linux Recovery
-
-# Boot from Live USB
-# Open Terminal
-
-sudo mount /dev/sda1 /mnt
-sudo grub-install --root-directory=/mnt /dev/sda
-sudo mount --bind /dev /mnt/dev
-sudo mount --bind /proc /mnt/proc
-sudo chroot /mnt
-apt-get install --reinstall linux-image-*
-## macOS Recovery
-
-# Boot into Recovery Mode (Cmd+R)
-# Open Terminal
-# Select "Reinstall macOS" from Recovery Mode
-# Or restore from Time Machine backup
 ---
 
 # ⚠️ Disclaimer
@@ -237,13 +112,7 @@ This project is intended for:
 The author is not responsible for any damage caused by improper usage.
 ---
 
-# 👨‍💻 Author
-
-### Your Name
-
-📧 Email: your.email@example.com
-🐦 Twitter: [@yourhandle](https://twitter.com/yourhandle)
-🌐 GitHub: [github.com/yourusername](https://github.com/yourusername)
+📧 Email: shayanghojoghi85@gmail.com
 
 ---
 
@@ -255,4 +124,3 @@ The author is not responsible for any damage caused by improper usage.
 
 </div>
 
-# 📚 Requirements
