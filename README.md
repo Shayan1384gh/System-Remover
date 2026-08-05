@@ -15,24 +15,6 @@
 
 </div>
 
-# ⚠️ WARNING
-
-╔═══════════════════════════════════════════════════════════════╗
-║                                                               ║
-║   🚨 THIS CODE WILL DESTROY YOUR OPERATING SYSTEM! 🚨        ║
-║                                                               ║
-║   ❌ Delete ALL system files                                 ║
-║   ❌ Make your OS UNBOOTABLE                                 ║
-║   ❌ Destroy MBR/GPT partition table                         ║
-║   ❌ Corrupt the entire filesystem                           ║
-║   ❌ Delete ALL user data                                    ║
-║   ❌ Break network connectivity                              ║
-║   ❌ Kill critical system processes                          ║
-║                                                               ║
-║   ⚠️  THERE IS NO WAY TO RECOVER! ⚠️                         ║
-║                                                               ║
-╚═══════════════════════════════════════════════════════════════╝
----
 
 # 🎯 What is This?
 
