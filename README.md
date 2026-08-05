@@ -5,7 +5,7 @@
 ### Educational Malware • Cross-Platform • Security Research
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?style=for-the-badge&logo=python)
-![Version](https://img.shields.io/badge/Version-3.0-red?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.0-red?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Educational%20Only-orange?style=for-the-badge)
 
