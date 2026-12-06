@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💀 System Destroyer
+# 💀 System Remover
 
 ### Educational Malware • Cross-Platform • Security Research
 
